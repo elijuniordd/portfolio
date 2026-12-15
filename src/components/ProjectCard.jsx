@@ -1,6 +1,6 @@
-import { FaGithub, FaRegImage } from 'react-icons/fa'
+import { FaGithub, FaGlobe, FaRegImage } from 'react-icons/fa'
 
-export default function ProjectCard({ project, lang, repoLabel, screenshotLabel }) {
+export default function ProjectCard({ project, lang, repoLabel, screenshotLabel, demoLabel, inProgressLabel }) {
   return (
     <article className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-900">
       {project.image ? (
@@ -11,7 +11,14 @@ export default function ProjectCard({ project, lang, repoLabel, screenshotLabel 
         </div>
       )}
       <div className="p-5">
-        <h3 className="text-lg font-semibold text-zinc-100">{project.name}</h3>
+        <h3 className="flex flex-wrap items-center gap-2 text-lg font-semibold text-zinc-100">
+          {project.name}
+          {project.inProgress && (
+            <span className="rounded-full border border-zinc-700 px-2 py-0.5 font-mono text-xs font-normal text-zinc-400">
+              {inProgressLabel}
+            </span>
+          )}
+        </h3>
         <p className="mt-2 text-sm text-zinc-400">{project.description[lang]}</p>
         <ul className="mt-4 flex flex-wrap gap-2">
           {project.techs.map((tech) => (
@@ -21,14 +28,26 @@ export default function ProjectCard({ project, lang, repoLabel, screenshotLabel 
           ))}
         </ul>
         <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-          <a
-            href={project.github}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-2 text-zinc-300 hover:text-accent"
-          >
-            <FaGithub /> {repoLabel}
-          </a>
+          {project.github && (
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 text-zinc-300 hover:text-accent"
+            >
+              <FaGithub /> {repoLabel}
+            </a>
+          )}
+          {project.demo && (
+            <a
+              href={project.demo}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 text-zinc-300 hover:text-accent"
+            >
+              <FaGlobe /> {demoLabel}
+            </a>
+          )}
           {project.screenshot && (
             <a
               href={project.screenshot}

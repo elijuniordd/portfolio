@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#fundo)"/>
+
+  <!-- prédio do hospital -->
+  <g transform="translate(60 90)">
+    <rect width="200" height="220" rx="6" fill="#fff" stroke="#0f766e" stroke-width="3"/>
+    <rect x="70" y="-40" width="60" height="44" rx="6" fill="#fff" stroke="#0f766e" stroke-width="3"/>
+    <rect x="94" y="-32" width="12" height="28" fill="#dc2626"/>
+    <rect x="86" y="-24" width="28" height="12" fill="#dc2626"/>
+    <g fill="#99f6e4" stroke="#0f766e" stroke-width="2">
+      <rect x="22" y="24" width="36" height="30"/><rect x="82" y="24" width="36" height="30"/><rect x="142" y="24" width="36" height="30"/>
+      <rect x="22" y="76" width="36" height="30"/><rect x="82" y="76" width="36" height="30"/><rect x="142" y="76" width="36" height="30"/>
+      <rect x="22" y="128" width="36" height="30"/><rect x="142" y="128" width="36" height="30"/>
+    </g>
+    <rect x="82" y="150" width="36" height="70" fill="#0f766e"/>
+    <!-- quarto 204 acendendo -->
+    <rect x="82" y="76" width="36" height="30" fill="#fde047"><animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- card de internação -->
+  <g transform="translate(320 70)" font-family="ui-monospace, Menlo, Consolas, monospace">
+    <rect width="280" height="220" rx="14" fill="#0d1117"/>
+    <circle cx="18" cy="18" r="5" fill="#ff5f57"/><circle cx="34" cy="18" r="5" fill="#febc2e"/><circle cx="50" cy="18" r="5" fill="#28c840"/>
+    <text x="20" y="56" fill="#5eead4" font-size="14" font-weight="700">POST /internacoes</text>
+    <g font-size="13">
+      <text x="20" y="86" fill="#a1a1aa">{</text>
+      <text x="36" y="106" fill="#93c5fd">"quarto"<tspan fill="#e4e4e7">: </tspan><tspan fill="#fde047">204</tspan><tspan fill="#e4e4e7">,</tspan></text>
+      <text x="36" y="126" fill="#93c5fd">"leito"<tspan fill="#e4e4e7">: </tspan><tspan fill="#fde047">"B"</tspan><tspan fill="#e4e4e7">,</tspan></text>
+      <text x="36" y="146" fill="#93c5fd">"status"<tspan fill="#e4e4e7">: </tspan><tspan fill="#86efac">"OCUPADO"</tspan></text>
+      <text x="20" y="166" fill="#a1a1aa">}</text>
+    </g>
+    <!-- batimento -->
+    <path d="M20 196 H90 L102 176 L116 212 L128 186 L138 196 H260" fill="none" stroke="#f87171" stroke-width="3"
+          stroke-linejoin="round" stroke-dasharray="300" stroke-dashoffset="300">
+      <animate attributeName="stroke-dashoffset" values="300;0" dur="2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

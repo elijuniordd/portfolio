@@ -127,7 +127,7 @@ export default function Terminal({ onPlay }) {
                 .map((p) => (
                   <li key={p.name}>
                     <span className="text-zinc-500">{p.date.slice(0, 4)}</span>{' '}
-                    <a href={p.github} target="_blank" rel="noreferrer" className="text-link hover:underline">
+                    <a href={p.github ?? p.demo} target="_blank" rel="noreferrer" className="text-link hover:underline">
                       {p.name}
                     </a>
                     <span className="text-zinc-500"> · {p.techs.slice(0, 3).join(', ')}</span>

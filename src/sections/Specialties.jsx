@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useState } from 'react'
 import { HiArrowRight, HiCheckCircle, HiOutlineFlag } from 'react-icons/hi'
-import { FaGithub } from 'react-icons/fa'
+import { FaGithub, FaGlobe } from 'react-icons/fa'
 import Section from '../components/Section'
 import TechIcon from '../components/TechIcon'
 import { useLanguage } from '../i18n/LanguageContext'
@@ -135,12 +135,16 @@ export default function Specialties() {
               {related.map((p) => (
                 <li key={p.name}>
                   <a
-                    href={p.github}
+                    href={p.github ?? p.demo}
                     target="_blank"
                     rel="noreferrer"
                     className="flex items-center gap-3 rounded-lg border border-zinc-800 bg-zinc-900 px-4 py-3 text-sm transition hover:border-accent"
                   >
-                    <FaGithub className="shrink-0 text-lg text-zinc-400" />
+                    {p.github ? (
+                      <FaGithub className="shrink-0 text-lg text-zinc-400" />
+                    ) : (
+                      <FaGlobe className="shrink-0 text-lg text-zinc-400" />
+                    )}
                     <span className="font-semibold text-zinc-100">{p.name}</span>
                     <span className="truncate text-zinc-500">{p.techs.slice(0, 3).join(' · ')}</span>
                   </a>

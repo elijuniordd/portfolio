@@ -125,7 +125,7 @@ ${pickedProjects
     (p) => `<div class="item">
   <div class="row"><strong>${esc(p.name)}</strong><span class="period">${p.date.slice(0, 4)}</span></div>
   <p>${esc(p.description[lang])}</p>
-  <p class="tags">${p.techs.map(esc).join(' · ')} · <a href="${p.github}">${bare(p.github)}</a></p>
+  <p class="tags">${p.techs.map(esc).join(' · ')} · <a href="${p.github ?? p.demo}">${bare(p.github ?? p.demo)}</a></p>
 </div>`,
   )
   .join('\n')}

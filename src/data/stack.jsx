@@ -7,6 +7,7 @@ import {
   SiGit,
   SiHibernate,
   SiJavascript,
+  SiMongodb,
   SiMysql,
   SiNodedotjs,
   SiPostgresql,
@@ -32,6 +33,7 @@ export const TECH = {
   Maven: { icon: SiApachemaven, color: '#C71A36' },
   MySQL: { icon: SiMysql, color: '#4479A1' },
   PostgreSQL: { icon: SiPostgresql, color: '#4169E1' },
+  MongoDB: { icon: SiMongodb, color: '#47A248' },
   SQL: { icon: TbSql, color: '#4479A1' },
   'C#': { icon: TbBrandCSharp, color: '#512BD4' },
   'ASP.NET': { icon: SiDotnet, color: '#512BD4' },
@@ -51,5 +53,5 @@ export const STACK_GROUPS = [
   { title: { pt: 'Salesforce', en: 'Salesforce' }, items: ['Salesforce', 'Apex', 'SOQL', 'LWC', 'Flow'] },
   { title: { pt: 'Back-end', en: 'Back end' }, items: ['Java', 'Spring Boot', 'Spring Data JPA', 'Maven', 'C#', 'ASP.NET', 'Node.js'] },
   { title: { pt: 'Front-end', en: 'Front end' }, items: ['React', 'JavaScript', 'TypeScript', 'Tailwind CSS', 'Vite'] },
-  { title: { pt: 'Dados e ferramentas', en: 'Data & tools' }, items: ['MySQL', 'PostgreSQL', 'Docker', 'Git', 'Postman'] },
+  { title: { pt: 'Dados e ferramentas', en: 'Data & tools' }, items: ['MySQL', 'PostgreSQL', 'MongoDB', 'Docker', 'Git', 'Postman'] },
 ]

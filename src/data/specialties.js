@@ -46,6 +46,7 @@ export const salesforce = {
   ],
   roadmap: [
     { name: 'Trailhead Ranger', done: true },
+    { name: 'Salesforce Certified Platform Foundations', done: false },
     { name: 'Salesforce Certified Platform Developer I', done: false },
     { name: 'Salesforce Certified Administrator', done: false },
     { name: 'Salesforce Certified Platform App Builder', done: false },
@@ -57,8 +58,8 @@ export const java = {
   id: 'java',
   name: 'Java + Spring Boot',
   intro: {
-    pt: 'Java foi a linguagem em que aprendi orientação a objetos e é a que mais uso na faculdade. Com Spring Boot construo APIs REST organizadas em camadas, com validação, DTOs, JPA e padrões de projeto.',
-    en: 'Java is the language where I learned object-oriented programming and the one I use most in college. With Spring Boot I build layered REST APIs, with validation, DTOs, JPA and design patterns.',
+    pt: 'Java foi a linguagem em que aprendi orientação a objetos e é a que mais uso na faculdade. Com Spring Boot construo APIs REST organizadas em camadas, com validação, DTOs, JPA, MongoDB e padrões de projeto.',
+    en: 'Java is the language where I learned object-oriented programming and the one I use most in college. With Spring Boot I build layered REST APIs, with validation, DTOs, JPA, MongoDB and design patterns.',
   },
   skills: [
     {
@@ -99,7 +100,7 @@ export const java = {
     { label: 'MySQL', detail: 'Docker' },
   ],
   roadmap: null,
-  projects: ['TP Hospedagem', 'ClimaAPI'],
+  projects: ['Reban.io', 'Sistema Hospitalar', 'TP Hospedagem', 'ClimaAPI'],
 }
 
 export const specialties = [salesforce, java]

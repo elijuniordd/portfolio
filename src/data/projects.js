@@ -1,4 +1,5 @@
-// Cada projeto: { date: 'AAAA-MM', name, description: {pt, en}, techs[], github, image }
+// Cada projeto: { date: 'AAAA-MM', name, description: {pt, en}, techs[], github?, demo?, inProgress?, image }
+// Precisa de pelo menos um link: `github` (repositório) ou `demo` (aplicação publicada).
 // A timeline ordena por `date` automaticamente (mais antigo → mais recente).
 // Capas animadas (SVG) em src/assets/projects/. `new URL` funciona no Vite e no Node (script do currículo). `screenshot` é opcional: print real do sistema.
 const n8nCover = new URL('../assets/projects/n8n-random-node.svg', import.meta.url).href
@@ -6,6 +7,8 @@ const coffeeTrackCover = new URL('../assets/projects/coffeetrack.svg', import.me
 const hospedagemCover = new URL('../assets/projects/tp-hospedagem.svg', import.meta.url).href
 const climaCover = new URL('../assets/projects/clima-api.svg', import.meta.url).href
 const oficinaCover = new URL('../assets/projects/oficina-do-amanha.svg', import.meta.url).href
+const rebanCover = new URL('../assets/projects/reban.svg', import.meta.url).href
+const hospitalarCover = new URL('../assets/projects/sistema-hospitalar.svg', import.meta.url).href
 
 const projects = [
   {
@@ -54,6 +57,17 @@ const projects = [
     image: climaCover,
   },
   {
+    date: '2026-09',
+    name: 'Reban.io',
+    description: {
+      pt: 'Sistema web de gestão de rebanho bovino para pequenas e médias propriedades, feito em equipe de 5 na PUC Minas e publicado na web. Desenvolvi o controle de acesso por propriedade e perfil (Proprietário, Vaqueiro e Consultor), os convites de equipe, a demarcação de piquetes no mapa com cálculo de área e a recuperação de senha por e-mail.',
+      en: 'Web system for cattle herd management on small and mid-sized farms, built by a team of 5 at PUC Minas and live on the web. I built access control by farm and role (Owner, Cowhand and Consultant), team invitations, paddock mapping with area calculation and password recovery by email.',
+    },
+    techs: ['Java', 'Spring Boot', 'MongoDB', 'React', 'TypeScript', 'Vite'],
+    demo: 'https://reban-io.vercel.app',
+    image: rebanCover,
+  },
+  {
     date: '2026-10',
     name: 'Oficina do Amanhã',
     description: {
@@ -63,6 +77,18 @@ const projects = [
     techs: ['TypeScript', 'Vite', 'Vitest', 'Playwright'],
     github: 'https://github.com/elijuniordd/arcade-frame',
     image: oficinaCover,
+  },
+  {
+    date: '2026-11',
+    name: 'Sistema Hospitalar',
+    inProgress: true,
+    description: {
+      pt: 'Sistema de informação hospitalar em Java e Spring Boot, feito em equipe de 5 na disciplina de Programação Modular. Cuido do módulo de internação e quartos e da modelagem do diagrama de classes.',
+      en: 'Hospital information system in Java and Spring Boot, built by a team of 5 for the Modular Programming course. I am responsible for the admissions and rooms module and the class diagram.',
+    },
+    techs: ['Java', 'Spring Boot', 'REST', 'UML'],
+    github: 'https://github.com/brito-code/sistema-hospitalar',
+    image: hospitalarCover,
   },
 ]
 

@@ -25,7 +25,10 @@ export default function Projects() {
               }`}
             />
             <p className="mb-3 font-mono text-sm text-accent">{project.date.slice(0, 4)}</p>
-            <ProjectCard project={project} lang={lang} repoLabel={t.projects.repo} screenshotLabel={t.projects.screenshot} />
+            <ProjectCard project={project} lang={lang} repoLabel={t.projects.repo} screenshotLabel={t.projects.screenshot}
+              demoLabel={t.projects.demo}
+              inProgressLabel={t.projects.inProgress}
+            />
           </li>
         ))}
       </ol>
