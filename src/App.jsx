@@ -18,7 +18,7 @@ export default function App() {
 
   return (
     <>
-      <Header />
+      <Header onPlay={play} />
       <main>
         <Hero onPlay={play} />
         <About />

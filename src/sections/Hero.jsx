@@ -58,6 +58,12 @@ export default function Hero({ onPlay }) {
             >
               <HiDownload /> {t.hero.resume}
             </a>
+            <button
+              onClick={onPlay}
+              className="inline-flex items-center gap-2 rounded-lg border border-accent/60 bg-accent/10 px-6 py-3 font-mono font-semibold text-accent transition hover:bg-accent/20"
+            >
+              💣 {t.hero2.play}
+            </button>
           </div>
           <div className="mt-6 flex flex-wrap items-center gap-5">
             {socials.map(({ icon: Icon, label, href }) => (
@@ -73,12 +79,6 @@ export default function Hero({ onPlay }) {
                 <Icon />
               </a>
             ))}
-            <button
-              onClick={onPlay}
-              className="font-mono text-sm text-zinc-500 transition hover:text-accent"
-            >
-              💣 {t.hero2.play}
-            </button>
           </div>
         </div>
         <Terminal onPlay={onPlay} />

@@ -64,6 +64,11 @@ const projects = [
       en: 'Web system for cattle herd management on small and mid-sized farms, built by a team of 5 at PUC Minas and live on the web. I built access control by farm and role (Owner, Cowhand and Consultant), team invitations, paddock mapping with area calculation and password recovery by email.',
     },
     techs: ['Java', 'Spring Boot', 'MongoDB', 'React', 'TypeScript', 'Vite'],
+    // Versão curta usada no currículo em PDF, para caber em uma página
+    resumeDescription: {
+      pt: 'Gestão de rebanho bovino feita em equipe de 5 na PUC Minas. Desenvolvi controle de acesso por perfil, convites de equipe, demarcação de piquetes no mapa e recuperação de senha.',
+      en: 'Cattle herd management built by a team of 5 at PUC Minas. I built role-based access, team invitations, paddock mapping and password recovery.',
+    },
     demo: 'https://reban-io.vercel.app',
     image: rebanCover,
   },

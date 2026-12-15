@@ -7,7 +7,7 @@ import profile from '../data/profile'
 
 const sections = ['about', 'specialties', 'projects', 'experience', 'resume', 'contact']
 
-export default function Header() {
+export default function Header({ onPlay }) {
   const { lang, t, toggle } = useLanguage()
   const [open, setOpen] = useState(false)
 
@@ -38,11 +38,13 @@ export default function Header() {
 
         <div className="hidden items-center gap-6 lg:flex">
           {links}
+          <PlayButton onClick={onPlay} label={t.hero2.play} />
           <ThemeSwitcher />
           <LangButton lang={lang} onClick={toggle} />
         </div>
 
         <div className="flex items-center gap-2 lg:hidden">
+          <PlayButton onClick={onPlay} label={t.hero2.play} />
           <ThemeSwitcher />
           <LangButton lang={lang} onClick={toggle} />
           <button onClick={() => setOpen(!open)} aria-label="Menu" className="text-2xl">
@@ -55,6 +57,19 @@ export default function Header() {
         <div className="flex flex-col gap-4 border-t border-zinc-800 px-4 py-4 lg:hidden">{links}</div>
       )}
     </header>
+  )
+}
+
+function PlayButton({ onClick, label }) {
+  return (
+    <button
+      onClick={onClick}
+      title={label}
+      aria-label={label}
+      className="rounded-md border border-accent/60 bg-accent/10 px-2 py-1 text-sm text-accent transition hover:bg-accent/20"
+    >
+      💣
+    </button>
   )
 }
 

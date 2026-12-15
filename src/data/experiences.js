@@ -13,15 +13,13 @@ const experiences = [
       pt: [
         'Triggers e classes Apex, consultas SOQL, Flows e Lightning Web Components.',
         'Correção de bugs e evolução das regras de cadastro de produtos (PIM).',
-        'Cargas e atualizações de dados em massa com Data Loader.',
-        'Deploys entre desenvolvimento, homologação e produção com Change Sets.',
+        'Cargas de dados com Data Loader e deploys entre ambientes com Change Sets.',
         'Cerimônias ágeis e contato direto com o time do cliente.',
       ],
       en: [
         'Apex triggers and classes, SOQL queries, Flows and Lightning Web Components.',
         'Bug fixes and new product registration rules in the PIM.',
-        'Bulk data loads and updates with Data Loader.',
-        'Deployments across development, QA and production with Change Sets.',
+        'Data loads with Data Loader and deployments across orgs with Change Sets.',
         'Agile ceremonies and direct work with the client team.',
       ],
     },
