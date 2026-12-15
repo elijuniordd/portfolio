@@ -32,7 +32,7 @@ export default function Header() {
             <CruzeiroStars className="hidden h-5 w-5 cruzeiro:block" />
           )}
           <span>
-            eli<span className="text-accent">.dev</span>
+            elidias<span className="text-accent">.dev</span>
           </span>
         </a>
 

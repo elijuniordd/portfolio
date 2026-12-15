@@ -1,17 +1,21 @@
 const pt = {
-  nav: { specialties: 'Stack', about: 'Sobre', projects: 'Projetos', experience: 'Experiências', contact: 'Contato', resume: 'Currículo' },
+  nav: { specialties: 'Especialidades', about: 'Sobre', projects: 'Projetos', experience: 'Experiências', contact: 'Contato', resume: 'Currículo' },
   hero: {
     greeting: 'Olá, eu sou',
-    role: 'Salesforce Developer @ Framework Digital · Engenharia de Software na PUC Minas · Trailhead Ranger',
+    title: 'Desenvolvedor Salesforce',
+    role: 'Apex, LWC, Flows e SOQL no dia a dia na Framework Digital. Java, Spring Boot e React nos projetos. Estudante de Engenharia de Software na PUC Minas e Trailhead Ranger.',
     cta: 'Fale comigo',
+    resume: 'Baixar currículo',
   },
   about: {
     title: 'Sobre Mim',
     paragraphs: [
-      'Sou estudante de Engenharia de Software na PUC Minas e desenvolvedor Salesforce na Framework Digital, em Belo Horizonte.',
-      'Hoje trabalho com Salesforce Core (Apex, SOQL, LWC e Flow) no catálogo de produtos de um grande cliente do varejo farmacêutico. Antes disso, passei por C#, ASP.NET e OutSystems.',
-      'Comecei na programação no técnico do CEFET-MG, mexendo com robótica, e já dei aula de lógica de programação para jovens num projeto social.',
-      'Meu objetivo é conquistar as certificações Salesforce, crescer como desenvolvedor e trabalhar em projetos internacionais.',
+      'Sou desenvolvedor Salesforce na Framework Digital, em Belo Horizonte, e estudo Engenharia de Software na PUC Minas.',
+      'No dia a dia trabalho com Salesforce Core no catálogo de produtos de um grande cliente do varejo farmacêutico: Apex, Flows, SOQL, Lightning Web Components e cargas de dados com Data Loader, em time ágil e com contato direto com o cliente. Antes disso, passei por C#, ASP.NET e OutSystems.',
+      'Sou Trailhead Ranger, com mais de 110 badges, e estou me preparando para as certificações Platform Foundations e Platform Developer I.',
+      'Fora do Salesforce, desenvolvo com Java, Spring Boot e React, como o Reban.io, sistema de gestão de rebanho bovino que construí em equipe.',
+      'Comecei na programação no técnico do CEFET-MG, mexendo com robótica. Já dei aula de lógica de programação para jovens num projeto social e hoje sigo ensinando na extensão da PUC, com oficinas para pequenos empreendedores.',
+      'Tenho interesse em arquitetura de soluções Salesforce e em tecnologia para o agronegócio. Meu objetivo é conquistar as certificações Salesforce, crescer como desenvolvedor e trabalhar em projetos internacionais.',
     ],
     education: 'Formação',
     educationList: [
@@ -19,10 +23,10 @@ const pt = {
       'Técnico — CEFET-MG (2021 – 2023), com robótica e modelagem 3D',
     ],
     interests: 'Competências',
-    interestsList: ['Salesforce', 'Apex', 'SOQL', 'LWC', 'Flow', 'Java', 'C#', 'JavaScript', 'React', 'Banco de dados'],
+    interestsList: ['Salesforce', 'Apex', 'SOQL', 'LWC', 'Flow', 'Data Loader', 'Java', 'Spring Boot', 'React', 'TypeScript', 'C#', 'Git', 'Banco de dados'],
     certifications: 'Certificações e cursos',
   },
-  projects: { title: 'Projetos', subtitle: 'Do mais antigo ao mais recente', repo: 'Repositório', screenshot: 'Ver tela real' },
+  projects: { title: 'Projetos', subtitle: 'Do mais antigo ao mais recente', repo: 'Repositório', screenshot: 'Ver tela real', demo: 'Ver aplicação', inProgress: 'em andamento' },
   experience: { title: 'Experiências' },
   contact: {
     title: 'Contato',

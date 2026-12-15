@@ -1,17 +1,21 @@
 const en = {
-  nav: { specialties: 'Stack', about: 'About', projects: 'Projects', experience: 'Experience', contact: 'Contact', resume: 'Resume' },
+  nav: { specialties: 'Specialties', about: 'About', projects: 'Projects', experience: 'Experience', contact: 'Contact', resume: 'Resume' },
   hero: {
     greeting: "Hi, I'm",
-    role: 'Salesforce Developer @ Framework Digital · Software Engineering at PUC Minas · Trailhead Ranger',
+    title: 'Salesforce Developer',
+    role: 'Apex, LWC, Flows and SOQL every day at Framework Digital. Java, Spring Boot and React in my projects. Software Engineering student at PUC Minas and Trailhead Ranger.',
     cta: 'Get in touch',
+    resume: 'Download resume',
   },
   about: {
     title: 'About Me',
     paragraphs: [
-      "I'm a Software Engineering student at PUC Minas and a Salesforce developer at Framework Digital, in Belo Horizonte, Brazil.",
-      'I currently work with Salesforce Core (Apex, SOQL, LWC and Flow) on the product catalog of a large pharmacy retail client. Before that, I worked with C#, ASP.NET and OutSystems.',
-      'I started programming in technical high school at CEFET-MG, working with robotics, and I have taught programming logic to young people in a social project.',
-      'My goal is to earn Salesforce certifications, keep growing as a developer and work on international projects.',
+      "I'm a Salesforce developer at Framework Digital, in Belo Horizonte, Brazil, and a Software Engineering student at PUC Minas.",
+      'Day to day I work with Salesforce Core on the product catalog of a large pharmacy retail client: Apex, Flows, SOQL, Lightning Web Components and data loads with Data Loader, on an agile team in direct contact with the client. Before that, I worked with C#, ASP.NET and OutSystems.',
+      "I'm a Trailhead Ranger with more than 110 badges, preparing for the Platform Foundations and Platform Developer I certifications.",
+      'Outside Salesforce, I build with Java, Spring Boot and React, like Reban.io, a cattle herd management system I built with my team.',
+      'I started programming in technical high school at CEFET-MG, working with robotics. I taught programming logic to young people in a social project, and today I keep teaching through a PUC Minas outreach project, with workshops for small business owners.',
+      "I'm interested in Salesforce solution architecture and technology for agribusiness. My goal is to earn Salesforce certifications, keep growing as a developer and work on international projects.",
     ],
     education: 'Education',
     educationList: [
@@ -19,10 +23,10 @@ const en = {
       'Technical high school — CEFET-MG (2021 – 2023), robotics and 3D modeling',
     ],
     interests: 'Skills',
-    interestsList: ['Salesforce', 'Apex', 'SOQL', 'LWC', 'Flow', 'Java', 'C#', 'JavaScript', 'React', 'Databases'],
+    interestsList: ['Salesforce', 'Apex', 'SOQL', 'LWC', 'Flow', 'Data Loader', 'Java', 'Spring Boot', 'React', 'TypeScript', 'C#', 'Git', 'Databases'],
     certifications: 'Certifications & courses',
   },
-  projects: { title: 'Projects', subtitle: 'From oldest to newest', repo: 'Repository', screenshot: 'See real screen' },
+  projects: { title: 'Projects', subtitle: 'From oldest to newest', repo: 'Repository', screenshot: 'See real screen', demo: 'Live app', inProgress: 'in progress' },
   experience: { title: 'Experience' },
   contact: {
     title: 'Contact',

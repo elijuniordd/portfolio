@@ -1,10 +1,18 @@
+import { FaEnvelope, FaGithub, FaLinkedin } from 'react-icons/fa'
+import { HiDownload } from 'react-icons/hi'
 import { useLanguage } from '../i18n/LanguageContext'
+import { resumeFiles } from './Resume'
 import Terminal from '../components/Terminal'
 import profile from '../data/profile'
 import CruzeiroStars from '../components/CruzeiroStars'
 
 export default function Hero({ onPlay }) {
-  const { t } = useLanguage()
+  const { lang, t } = useLanguage()
+  const socials = [
+    { icon: FaLinkedin, label: 'LinkedIn', href: profile.linkedin },
+    { icon: FaGithub, label: 'GitHub', href: profile.github },
+    { icon: FaEnvelope, label: 'E-mail', href: `mailto:${profile.email}` },
+  ]
   return (
     <section id="top" className="relative overflow-hidden pt-16">
       {/* Grade de fundo */}
@@ -34,6 +42,7 @@ export default function Hero({ onPlay }) {
           )}
           <p className="font-mono text-accent">{t.hero.greeting}</p>
           <h1 className="mt-2 text-5xl font-bold text-zinc-100 sm:text-6xl">{profile.name}</h1>
+          <p className="mt-3 text-2xl font-semibold text-accent">{t.hero.title}</p>
           <p className="mt-4 max-w-md text-lg text-zinc-400">{t.hero.role}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
@@ -42,9 +51,31 @@ export default function Hero({ onPlay }) {
             >
               {t.hero.cta}
             </a>
+            <a
+              href={resumeFiles(lang).pdf}
+              download
+              className="inline-flex items-center gap-2 rounded-lg border border-zinc-700 px-6 py-3 font-semibold text-zinc-200 transition hover:border-accent hover:text-accent"
+            >
+              <HiDownload /> {t.hero.resume}
+            </a>
+          </div>
+          <div className="mt-6 flex flex-wrap items-center gap-5">
+            {socials.map(({ icon: Icon, label, href }) => (
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={label}
+                title={label}
+                className="text-2xl text-zinc-400 transition hover:text-accent"
+              >
+                <Icon />
+              </a>
+            ))}
             <button
               onClick={onPlay}
-              className="rounded-lg border border-zinc-700 px-6 py-3 font-semibold text-zinc-200 transition hover:border-accent hover:text-accent"
+              className="font-mono text-sm text-zinc-500 transition hover:text-accent"
             >
               💣 {t.hero2.play}
             </button>
