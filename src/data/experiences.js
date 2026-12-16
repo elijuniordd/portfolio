@@ -26,7 +26,7 @@ const experiences = [
   },
   {
     company: 'Framework Digital',
-    role: { pt: 'Software Developer', en: 'Software Developer' },
+    role: { pt: 'Software Developer (Estágio)', en: 'Software Developer (Intern)' },
     period: { pt: 'nov. 2025 — mar. 2026', en: 'Nov 2025 — Mar 2026' },
     description: {
       // TODO: descrever o que você fez nesse período
