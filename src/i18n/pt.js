@@ -2,7 +2,7 @@ const pt = {
   nav: { specialties: 'Especialidades', about: 'Sobre', projects: 'Projetos', experience: 'Experiências', contact: 'Contato', resume: 'Currículo' },
   hero: {
     greeting: 'Olá, eu sou',
-    title: 'Desenvolvedor Salesforce',
+    title: 'Estagiário de Desenvolvimento Salesforce',
     role: 'Apex, LWC, Flows e SOQL no dia a dia na Framework Digital. Java, Spring Boot e React nos projetos. Estudante de Engenharia de Software na PUC Minas e Trailhead Ranger.',
     cta: 'Fale comigo',
     resume: 'Baixar currículo',
@@ -10,7 +10,7 @@ const pt = {
   about: {
     title: 'Sobre Mim',
     paragraphs: [
-      'Sou desenvolvedor Salesforce na Framework Digital, em Belo Horizonte, e estudo Engenharia de Software na PUC Minas.',
+      'Sou estagiário de desenvolvimento Salesforce na Framework Digital, em Belo Horizonte, e estudo Engenharia de Software na PUC Minas.',
       'No dia a dia trabalho com Salesforce Core no catálogo de produtos de um grande cliente do varejo farmacêutico: Apex, Flows, SOQL, Lightning Web Components e cargas de dados com Data Loader, em time ágil e com contato direto com o cliente. Antes disso, passei por C#, ASP.NET e OutSystems.',
       'Sou Trailhead Ranger, com mais de 110 badges, e estou me preparando para as certificações Platform Foundations e Platform Developer I.',
       'Fora do Salesforce, desenvolvo com Java, Spring Boot e React, como o Reban.io, sistema de gestão de rebanho bovino que construí em equipe.',

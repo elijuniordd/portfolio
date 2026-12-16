@@ -2,7 +2,7 @@ const en = {
   nav: { specialties: 'Specialties', about: 'About', projects: 'Projects', experience: 'Experience', contact: 'Contact', resume: 'Resume' },
   hero: {
     greeting: "Hi, I'm",
-    title: 'Salesforce Developer',
+    title: 'Salesforce Developer Intern',
     role: 'Apex, LWC, Flows and SOQL every day at Framework Digital. Java, Spring Boot and React in my projects. Software Engineering student at PUC Minas and Trailhead Ranger.',
     cta: 'Get in touch',
     resume: 'Download resume',
@@ -10,7 +10,7 @@ const en = {
   about: {
     title: 'About Me',
     paragraphs: [
-      "I'm a Salesforce developer at Framework Digital, in Belo Horizonte, Brazil, and a Software Engineering student at PUC Minas.",
+      "I'm a Salesforce developer intern at Framework Digital, in Belo Horizonte, Brazil, and a Software Engineering student at PUC Minas.",
       'Day to day I work with Salesforce Core on the product catalog of a large pharmacy retail client: Apex, Flows, SOQL, Lightning Web Components and data loads with Data Loader, on an agile team in direct contact with the client. Before that, I worked with C#, ASP.NET and OutSystems.',
       "I'm a Trailhead Ranger with more than 110 badges, preparing for the Platform Foundations and Platform Developer I certifications.",
       'Outside Salesforce, I build with Java, Spring Boot and React, like Reban.io, a cattle herd management system I built with my team.',

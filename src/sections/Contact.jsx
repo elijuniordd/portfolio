@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import emailjs from '@emailjs/browser'
-import { FaEnvelope, FaGithub, FaInstagram, FaLinkedin, FaWhatsapp } from 'react-icons/fa'
+import { FaEnvelope, FaGithub, FaInstagram, FaLinkedin, FaSalesforce, FaWhatsapp } from 'react-icons/fa'
 import Section from '../components/Section'
 import { useLanguage } from '../i18n/LanguageContext'
 import profile from '../data/profile'
@@ -28,6 +28,7 @@ export default function Contact() {
     { icon: FaLinkedin, label: 'LinkedIn', href: profile.linkedin },
     { icon: FaInstagram, label: 'Instagram', href: profile.instagram },
     { icon: FaGithub, label: 'GitHub', href: profile.github },
+    { icon: FaSalesforce, label: 'Trailhead', href: profile.trailhead },
   ]
 
   const onChange = (e) => setForm({ ...form, [e.target.name]: e.target.value })

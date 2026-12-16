@@ -2,12 +2,12 @@
 // vêm dos outros arquivos de src/data, para não repetir informação.
 const resume = {
   title: {
-    pt: 'Desenvolvedor Salesforce · Apex, LWC, Flows, SOQL · Java e Spring Boot',
-    en: 'Salesforce Developer · Apex, LWC, Flows, SOQL · Java and Spring Boot',
+    pt: 'Estagiário de Desenvolvimento Salesforce · Apex, LWC, Flows, SOQL · Java e Spring Boot',
+    en: 'Salesforce Developer Intern · Apex, LWC, Flows, SOQL · Java and Spring Boot',
   },
   summary: {
-    pt: 'Desenvolvedor Salesforce na Framework Digital, com Apex, Flows, SOQL, LWC e Data Loader no catálogo de produtos de um grande cliente do varejo farmacêutico. Estudante de Engenharia de Software na PUC Minas, com experiência anterior em C#, ASP.NET e OutSystems e projetos em Java, Spring Boot e React. Trailhead Ranger, me preparando para as certificações Platform Foundations e Platform Developer I.',
-    en: 'Salesforce Developer at Framework Digital, working with Apex, Flows, SOQL, LWC and Data Loader on the product catalog of a large pharmacy retail client. Software Engineering student at PUC Minas, with previous experience in C#, ASP.NET and OutSystems and projects in Java, Spring Boot and React. Trailhead Ranger, preparing for the Platform Foundations and Platform Developer I certifications.',
+    pt: 'Estagiário de desenvolvimento Salesforce na Framework Digital, com Apex, Flows, SOQL, LWC e Data Loader no catálogo de produtos de um grande cliente do varejo farmacêutico. Estudante de Engenharia de Software na PUC Minas, com experiência anterior em C#, ASP.NET e OutSystems e projetos em Java, Spring Boot e React. Trailhead Ranger, me preparando para as certificações Platform Foundations e Platform Developer I.',
+    en: 'Salesforce Developer Intern at Framework Digital, working with Apex, Flows, SOQL, LWC and Data Loader on the product catalog of a large pharmacy retail client. Software Engineering student at PUC Minas, with previous experience in C#, ASP.NET and OutSystems and projects in Java, Spring Boot and React. Trailhead Ranger, preparing for the Platform Foundations and Platform Developer I certifications.',
   },
   education: [
     {

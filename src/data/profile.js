@@ -8,6 +8,7 @@ const profile = {
   whatsapp: '5534997766769', // DDI + DDD + número, só dígitos
   linkedin: 'https://www.linkedin.com/in/elijddias',
   github: 'https://github.com/elijuniordd',
+  trailhead: 'https://www.salesforce.com/trailblazer/elijddias',
   instagram: 'https://www.instagram.com/_domingoseli/',
   // Escudo oficial do Cruzeiro, exibido no tema Cruzeiro.
   // Fonte: Wikimedia Commons (domínio público; marca registrada do Cruzeiro Esporte Clube).
