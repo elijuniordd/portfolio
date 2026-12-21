@@ -29,7 +29,7 @@ const resume = {
   ],
   languages: [
     { name: { pt: 'Português', en: 'Portuguese' }, level: { pt: 'Nativo', en: 'Native' } },
-    { name: { pt: 'Inglês', en: 'English' }, level: { pt: 'Intermediário avançado (B2)', en: 'Upper intermediate (B2)' } },
+    { name: { pt: 'Inglês', en: 'English' }, level: { pt: 'Intermediário (B1)', en: 'Intermediate (B1)' } },
   ],
   // Nomes dos projetos (de projects.js) que entram no currículo, nesta ordem
   projects: ['CoffeeTrack Minas', 'Reban.io', 'TP Hospedagem', 'ClimaAPI'],
