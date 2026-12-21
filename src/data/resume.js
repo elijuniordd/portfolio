@@ -32,7 +32,7 @@ const resume = {
     { name: { pt: 'Inglês', en: 'English' }, level: { pt: 'Intermediário avançado (B2)', en: 'Upper intermediate (B2)' } },
   ],
   // Nomes dos projetos (de projects.js) que entram no currículo, nesta ordem
-  projects: ['CoffeeTrack Minas', 'Reban.io', 'TP Hospedagem', 'ClimaAPI'],
+  projects: ['CoffeeTrack Minas', 'Reban.io', 'Sistema Hospitalar', 'ClimaAPI'],
 }
 
 export default resume

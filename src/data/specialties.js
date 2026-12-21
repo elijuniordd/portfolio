@@ -100,7 +100,7 @@ export const java = {
     { label: 'MySQL', detail: 'Docker' },
   ],
   roadmap: null,
-  projects: ['Reban.io', 'Sistema Hospitalar', 'TP Hospedagem', 'ClimaAPI'],
+  projects: ['Reban.io', 'Sistema Hospitalar', 'ClimaAPI'],
 }
 
 export const specialties = [salesforce, java]

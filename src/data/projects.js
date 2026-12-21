@@ -4,7 +4,6 @@
 // Capas animadas (SVG) em src/assets/projects/. `new URL` funciona no Vite e no Node (script do currículo). `screenshot` é opcional: print real do sistema.
 const n8nCover = new URL('../assets/projects/n8n-random-node.svg', import.meta.url).href
 const coffeeTrackCover = new URL('../assets/projects/coffeetrack.svg', import.meta.url).href
-const hospedagemCover = new URL('../assets/projects/tp-hospedagem.svg', import.meta.url).href
 const climaCover = new URL('../assets/projects/clima-api.svg', import.meta.url).href
 const oficinaCover = new URL('../assets/projects/oficina-do-amanha.svg', import.meta.url).href
 const rebanCover = new URL('../assets/projects/reban.svg', import.meta.url).href
@@ -33,17 +32,6 @@ const projects = [
     github: 'https://github.com/elijuniordd/CoffeeTrack',
     image: coffeeTrackCover,
     screenshot: 'https://github.com/user-attachments/assets/2c88e6ca-029b-46e3-b052-b78e97e8c255',
-  },
-  {
-    date: '2026-04',
-    name: 'TP Hospedagem',
-    description: {
-      pt: 'Sistema de reservas de hospedagem feito em grupo na disciplina de Programação Modular: back-end em Spring Boot com MySQL, front-end em React, notificações, cancelamento de reservas e pagamentos integrados.',
-      en: 'Lodging booking system built as a team for the Modular Programming course: Spring Boot back end with MySQL, React front end, notifications, booking cancellation and integrated payments.',
-    },
-    techs: ['Java', 'Spring Boot', 'MySQL', 'React', 'Docker'],
-    github: 'https://github.com/Programacao-Modular-PUC/trabalho-pratico-tphospedagem',
-    image: hospedagemCover,
   },
   {
     date: '2026-08',
